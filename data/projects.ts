@@ -63,7 +63,7 @@ This project demonstrates my early mobile engineering foundation and ability to 
       "Mobile Data Integration",
       "End-to-End Feature Development",
     ],
-    liveUrl: "https://burhans-portfolio.netlify.app/assets/Baby-proj.mp4",
+    liveUrl: "https://ik.imagekit.io/ewshqneh2/Baby-proj.mp4",
     githubUrl: "https://github.com/BurhanSiraj/Flutter-App-Baby",
   },
   {
