@@ -58,6 +58,7 @@ export const skills: Skill[] = [
       "Tailwind CSS",
       "Bootstrap",
       "WordPress",
+      "Wix",
     ],
   },
   {
