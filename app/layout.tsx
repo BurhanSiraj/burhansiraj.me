@@ -2,12 +2,15 @@ import type { Metadata } from "next";
 import { Source_Sans_3 } from "next/font/google";
 import "./globals.css";
 
+const siteUrl = "https://burhansiraj.me";
+
 const sourceSans = Source_Sans_3({
   subsets: ["latin"],
   weight: ["400", "600", "700"],
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL(siteUrl),
   title: "Burhan Siraj | Applied AI/ML & Data Engineer with MLOps",
   description:
     "Portfolio of Burhan Siraj. Applied AI/ML Engineer, Data Engineer, Agentic AI specialist. Pursuing BSCS at Iqra University.",
@@ -20,11 +23,25 @@ export const metadata: Metadata = {
     "Python",
     "Next.js",
   ],
+  alternates: {
+    canonical: "/",
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+      "max-video-preview": -1,
+    },
+  },
   openGraph: {
     title: "Burhan Siraj | Applied AI/ML & Data Engineer with MLOps",
     description:
       "Portfolio of Burhan Siraj. Applied AI/ML Engineer, Data Engineer, Agentic AI specialist.",
-    url: "https://burhansiraj.me",
+    url: siteUrl,
     siteName: "Burhan Siraj Portfolio",
     locale: "en_US",
     type: "website",

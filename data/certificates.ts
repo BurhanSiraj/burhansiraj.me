@@ -9,8 +9,14 @@ export const certificates: Certificate[] = [
   },
   {
     id: "2",
-    name: "PITP Data Science",
-    issuer: "PITP",
+    name: "NED Data Science",
+    issuer: "NED",
+    year: "2026",
+  },
+  {
+    id: "4",
+    name: "Data Science & SE Practices from Coursera",
+    issuer: "Coursera",
     year: "2026",
   },
   {

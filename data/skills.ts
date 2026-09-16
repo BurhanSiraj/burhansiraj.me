@@ -76,6 +76,7 @@ export const skills: Skill[] = [
       "Cloudflare",
       "Prometheus",
       "Grafana",
+      "Posthog",
       "Sentry",
     ],
   },

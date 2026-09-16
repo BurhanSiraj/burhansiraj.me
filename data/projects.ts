@@ -3,7 +3,7 @@ import { Project } from "@/types";
 export const projects: Project[] = [
   {
     id: "4",
-    title: "🚀 SpaceX Falcon 9 Landing Prediction",
+    title: "SpaceX Falcon 9 Landing Prediction",
     description:
       "End-to-end data science pipeline to predict Falcon 9 first-stage landing success for launch cost and risk estimation",
     fullDescription: `This capstone project predicts whether Falcon 9 first-stage boosters will land successfully (1) or fail (0), helping estimate launch economics and risk.
@@ -33,11 +33,11 @@ Pipeline:
       "Risk-aware Decision Support",
     ],
     liveUrl: "https://spacex-ds.streamlit.app/",
-    githubUrl: "https://github.com/BurhanDon/SpaceX_DS_Capstone",
+    githubUrl: "https://github.com/BurhanSiraj/SpaceX_DS_Capstone",
   },
   {
     id: "5",
-    title: "🛍️ Baby Shop Hub",
+    title: "Baby Shop Hub",
     description:
       "Flutter mobile app with Firebase backend featuring authentication, product display, admin dashboard, and multi-page navigation",
     fullDescription: `A self-built mobile development project focused on delivering a practical e-commerce style app experience.
@@ -64,11 +64,11 @@ This project demonstrates my early mobile engineering foundation and ability to 
       "End-to-End Feature Development",
     ],
     liveUrl: "https://burhans-portfolio.netlify.app/assets/Baby-proj.mp4",
-    githubUrl: "https://github.com/BurhanDon/Flutter-App-Baby",
+    githubUrl: "https://github.com/BurhanSiraj/Flutter-App-Baby",
   },
   {
     id: "6",
-    title: "📞 Iris AI",
+    title: "Iris AI",
     description:
       "AI-powered front desk / caller agent SaaS built with a friend using the MERN stack, handling AI call answering, booking, and confirmations",
     fullDescription: `Iris AI is an AI-powered front desk product for service businesses — an AI receptionist that answers calls, books appointments, sends confirmations, and logs call data automatically.
@@ -106,7 +106,7 @@ Highlights:
   },
   {
     id: "7",
-    title: "🧂 Pak Pink",
+    title: "Pak Pink",
     description:
       "Business website built end-to-end for a Pakistani startup exporting Himalayan pink salt to B2B/wholesale buyers",
     fullDescription: `Pak Pink is a business website for a Pakistani local startup exporting Himalayan pink salt (edible salt, industrial salt, home decor, and private label products) to global B2B and wholesale clients.
@@ -131,7 +131,7 @@ Highlights:
   },
   {
     id: "9",
-    title: "🪲 Isopod Keepers",
+    title: "Isopod Keepers",
     description:
       "WordPress marketplace site built with a friend for an American startup serving the isopod-keeping hobbyist community",
     fullDescription: `Isopod Keepers is a community-driven marketplace platform for the isopod hobby, featuring auctions, seller and buyer profiles, and community-focused discovery.
@@ -147,7 +147,7 @@ Highlights:
   },
   {
     id: "10",
-    title: "🧼 Moral Clean",
+    title: "Moral Clean",
     description:
       "Business website built end-to-end for a Pakistani startup supplying commercial/industrial cleaning equipment to B2B clients",
     fullDescription: `Moral Clean is a business website for a Pakistani startup supplying commercial cleaning equipment, replacement parts, and technical service to industrial and facility operations.
