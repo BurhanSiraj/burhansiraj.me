@@ -1,5 +1,6 @@
 "use client";
 
+import posthog from "posthog-js";
 import Header from "@/components/sections/Header";
 import Objective from "@/components/sections/Objective";
 import Experience from "@/components/sections/Experience";
@@ -10,6 +11,7 @@ import Certificates from "@/components/sections/Certificates";
 
 export default function Home() {
   const handlePrint = () => {
+    posthog.capture("resume_print_clicked");
     window.print();
   };
 
