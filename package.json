@@ -14,6 +14,7 @@
   "license": "ISC",
   "description": "",
   "dependencies": {
+    "@fontsource-variable/source-sans-3": "^5.3.1",
     "next": "^16.1.7",
     "posthog-js": "^1.457.5",
     "react": "^19.2.4",

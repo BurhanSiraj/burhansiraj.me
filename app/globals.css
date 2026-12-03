@@ -10,6 +10,10 @@ html {
   scroll-behavior: smooth;
 }
 
+body {
+  font-family: "Source Sans 3 Variable", sans-serif;
+}
+
 main {
   @apply max-w-[768px] mx-auto px-6 py-8 md:px-8 md:py-12;
 }

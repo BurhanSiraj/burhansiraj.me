@@ -1,13 +1,8 @@
 import type { Metadata } from "next";
-import { Source_Sans_3 } from "next/font/google";
+import "@fontsource-variable/source-sans-3";
 import "./globals.css";
 
 const siteUrl = "https://burhansiraj.me";
-
-const sourceSans = Source_Sans_3({
-  subsets: ["latin"],
-  weight: ["400", "600", "700"],
-});
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -55,7 +50,7 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en">
-      <body className={`${sourceSans.className} bg-bg text-primary`}>
+      <body className="bg-bg text-primary">
         {children}
       </body>
     </html>
