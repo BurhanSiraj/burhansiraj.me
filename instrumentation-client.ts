@@ -7,6 +7,7 @@ const hostname = window.location.hostname;
 if (
   process.env.NODE_ENV === "production" &&
   (hostname === "burhansiraj.me" || hostname === "www.burhansiraj.me") &&
+  !/^\/analytics(?:\/|$)/.test(window.location.pathname) &&
   token &&
   (host === "https://eu.i.posthog.com" || host === "https://us.i.posthog.com")
 ) {
